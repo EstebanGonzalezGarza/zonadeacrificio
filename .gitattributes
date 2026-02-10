@@ -1,0 +1,2 @@
+vid/more.mov filter=lfs diff=lfs merge=lfs -text
+img/more.mov filter=lfs diff=lfs merge=lfs -text
